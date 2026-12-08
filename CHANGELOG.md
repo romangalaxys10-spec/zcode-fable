@@ -114,3 +114,6 @@ All notable changes to the fable plugin. Format: Keep-a-Changelog-ish, newest fi
 
 ## v0.1.0 — 2026-09-23 — initial release
 - Multi-dataset retrieval, lesson corpus, fable skill.
+
+## 2026-12-08
+- Embedded llm-orchestra + Swarmstorm routing; gen-ui-form on coding implement/review.

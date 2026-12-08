@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "mimosa-hook-status/v1",
+  "recordedAt": "2026-09-24T09:35:31.960Z",
+  "sessionId": "sess_32ea02b6-a020-4beb-bece-362ef481d286",
+  "event": "PostToolUse",
+  "toolName": "Edit",
+  "file": "/Users/d/Documents/Projects/Market Researches/plugins/fable/README.md",
+  "outcome": "clear",
+  "coverage": "complete",
+  "findingCount": 0,
+  "durationMs": 3,
+  "hostState": "hook_complete",
+  "reportHint": ".mimosa/reports/"
+}
